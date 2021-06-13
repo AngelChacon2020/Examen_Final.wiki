@@ -104,7 +104,7 @@ En el escenario del parque de juegos se debe llevar el control de los ingresos, 
 - Gastos en los juegos
 - Compra de nuevos paquetes de juegos
 - Paquete de juegos ilimitados 
-- Autenticación de usuarios
+- Autenticación de usuarios por medio de código QR
 
 
 **Entregables:**
