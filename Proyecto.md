@@ -97,10 +97,10 @@ En el escenario del parque de juegos se debe llevar el control de los ingresos, 
 
 **Módulos:**
 
+- Realización de pago con tarjea Crédito/Debito
 - Control de ingresos
 - Corte de caja y reportes
 - Estadísticas
-- Realización de pago con tarjea Crédito/Debito
 - Gastos en los juegos
 - Compra de nuevos paquetes de juegos
 - Paquete de juegos ilimitados 
