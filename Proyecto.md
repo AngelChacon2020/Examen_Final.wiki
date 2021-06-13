@@ -172,8 +172,8 @@ Este proyecto tiene como alcance realizar una billetera virtual, con estimación
 | :-: | :-: | :-: |
 |**Comunicación** |Se planeará como se realizará el proyecto y la aplicación a utilizar.|**Dia 1 y 2**|
 |**Planeación**|Se repartirá el trabajo entre los 5 integrantes y se empezará a trabajar en la aplicación.|**Dia 3 al 7**|
-|**Modelado**|<p>Se conocerán las tecnologías con las que se van a trabajar. </p><p>Realizar el diagrama ER de </p><p>Planeación para le realización de la base de datos </p>|**Dia 7 al 15**|
-|**Construcción** |Construcción del documento de las fechas estimadas del desarrollo.|**Dia 15 al 29**|
+|**Modelado**|<p>Se conocerán las tecnologías con las que se van a trabajar. </p><p>Realizar el diagrama ER de </p><p>Planeación para le realización de la base de datos </p>|**Dia 8 al 15**|
+|**Construcción** |Construcción del documento de las fechas estimadas del desarrollo.|**Dia 16 al 29**|
 |**Entrega**|Entrega del plan de trabajo de la primera fase y el diagrama ER.|**Dia 30**|
 
 **Fase Incremental 2:**
@@ -182,8 +182,8 @@ Este proyecto tiene como alcance realizar una billetera virtual, con estimación
 | :-: | :-: | :-: |
 |**Comunicación** |Se realizan las pruebas correspondientes y si se necesita realizar un cambio, se hará.|**Dia 1 al 3**|
 |**Planeación**|Se hablará con el equipo y se asignará trabajo a todo el equipo.|**Dia 4 al 7**|
-|**Modelado**|Analizar el funcionamiento de la aplicación. |**Dia 7 al 12**|
-|**Construcción** |Realizar como se vería la aplicación y la realización de la base de datos|**Dia 12 al 28**|
+|**Modelado**|Analizar el funcionamiento de la aplicación. |**Dia 8 al 12**|
+|**Construcción** |Realizar como se vería la aplicación y la realización de la base de datos|**Dia 13 al 28**|
 |**Entrega**|<p>Pruebas a la aplicación </p><p>Entrega de la segunda fase</p>|**Dia 29 y 30**|
 
 
@@ -191,8 +191,8 @@ Este proyecto tiene como alcance realizar una billetera virtual, con estimación
 | :-: | :-: | :-: |
 |**Comunicación** |Reunir al equipo de trabajo y hacer las pruebas de la aplicación y si realizar cambios si es necesario.|**Dia 1 al 3**|
 |**Planeación**|Distribuir el trabajo al equipo para el complimiento del plazo de realización.|**Dia 4 al 5**|
-|**Modelado**|Diseñar las funcionalidades de la aplicación y un pequeño demo de uso para los usuarios.|**Dia 5 al 22**|
-|**Construcción** |Realizar como se vería la aplicación y la realización de la base de la base de datos.|**Dia 22 al 28**|
+|**Modelado**|Diseñar las funcionalidades de la aplicación y un pequeño demo de uso para los usuarios.|**Dia 6 al 22**|
+|**Construcción** |Realizar como se vería la aplicación y la realización de la base de la base de datos.|**Dia 23 al 28**|
 |**Entrega**|Presentación de la aplicación y distribución en las plataformas.|**Dia 29 y 30**|
 **Fase incremental 3:**
 
