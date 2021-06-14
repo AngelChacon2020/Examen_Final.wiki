@@ -186,7 +186,7 @@ Este proyecto tiene como alcance realizar una billetera virtual, con estimación
 |**Construcción** |Realizar como se vería la aplicación y la realización de la base de datos|**Dia 13 al 28**|
 |**Entrega**|<p>Pruebas a la aplicación </p><p>Entrega de la segunda fase</p>|**Dia 29 y 30**|
 
-**Fase Incremental 3:
+**Fase Incremental 3:https://github.com/AngelChacon2020/Examen_Final/projects/1#column-14717883
 |**Fases**|**Actividad**|**Fecha**|
 | :-: | :-: | :-: |
 |**Comunicación** |Reunir al equipo de trabajo y hacer las pruebas de la aplicación y si realizar cambios si es necesario.|**Dia 1 al 3**|
