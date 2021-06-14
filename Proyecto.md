@@ -176,7 +176,7 @@ Este proyecto tiene como alcance realizar una billetera virtual, con estimación
 |**Construcción** |Construcción del documento de las fechas estimadas del desarrollo.|**Dia 16 al 29**|
 |**Entrega**|Entrega del plan de trabajo de la primera fase y el diagrama ER.|**Dia 30**|
 
-**Fase Incremental 2:**
+**Fase Incremental 2:**https://github.com/AngelChacon2020/Examen_Final/projects/1#column-14717882
 
 |**Fases**|**Actividad**|**Fecha**|
 | :-: | :-: | :-: |
