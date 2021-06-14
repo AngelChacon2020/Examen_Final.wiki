@@ -166,7 +166,7 @@ Este proyecto tiene como alcance realizar una billetera virtual, con estimación
 
 **Calendario:**
 
-**Fase Incremental 1:**
+**Fase Incremental 1:** https://github.com/AngelChacon2020/Examen_Final/projects/1#column-14717878
 
 |**Fases**|**Actividad**|**Fecha**|
 | :-: | :-: | :-: |
